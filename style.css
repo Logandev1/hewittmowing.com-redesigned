@@ -1,0 +1,284 @@
+/* GLOBAL STYLES */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  background: linear-gradient(to bottom right, #1b5e20, #4caf50);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.4);
+  padding: 0.5rem 1.5rem;
+  height: 59px;
+  box-sizing: border-box;
+}
+
+.nav-logo img.logo-img {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.navbar ul li a:hover {
+  color: #c8e6c9;
+}
+
+/* HERO HEADER */
+.hero {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: rgba(0,0,0,0.3);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* UNIVERSAL CARD STYLES */
+.feature-card,
+.service-card,
+.info-card,
+.team-card,
+.legal-card,
+.error-card {
+  background: rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover,
+.service-card:hover,
+.info-card:hover,
+.team-card:hover,
+.legal-card:hover,
+.error-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* CARD HEADINGS */
+.feature-card h3,
+.service-card h2,
+.info-card h2,
+.team-card h2,
+.legal-card h2,
+.error-card h1 {
+  color: #c8e6c9;
+  margin-bottom: 0.5rem;
+}
+
+/* CARD TEXT */
+.feature-card p,
+.service-card p,
+.info-card p,
+.team-card p,
+.legal-card p,
+.error-card p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* CARD IMAGES */
+.card-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* GRID LAYOUTS */
+.features,
+.services-grid,
+.legal-grid,
+.team-grid,
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 3rem;
+}
+
+/* HISTORY CARD */
+.history-card {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.history-card .info-card {
+  max-width: 500px;
+}
+
+/* TEAM PAGE */
+.team-header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: rgba(0,0,0,0.3);
+}
+
+.team-intro {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  border: 3px solid #c8e6c9;
+}
+
+.role {
+  display: inline-block;
+  background: #66bb6a;
+  padding: 0.3rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+/* LEGAL PAGE */
+.legal-header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: rgba(0,0,0,0.3);
+}
+
+/* ERROR PAGE */
+.error-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.error-card h1 {
+  font-size: 4rem;
+  margin: 0;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #66bb6a;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #388e3c;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(0,0,0,0.3);
+  font-size: 0.8rem;
+}
+
+/* MOBILE OVERRIDES */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 0.5rem;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    align-items: center;
+  }
+
+  .logo-img {
+    height: 24px;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .info-card,
+  .service-card,
+  .team-card,
+  .legal-card {
+    width: 100%;
+  }
+
+  .features,
+  .services-grid,
+  .legal-grid,
+  .team-grid,
+  .info-cards {
+    grid-template-columns: 1fr;
+    padding: 2rem 1rem;
+  }
+}
+
+.why-choose-us {
+  background: rgba(0,0,0,0.3);
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem;
+  text-align: center;
+}
+.announcement-banner {
+  background-color: #2e7d32; /* brand green */
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* ensures it stays above nav */
+}
+
+.announcement-banner p {
+  margin: 0;
+}
